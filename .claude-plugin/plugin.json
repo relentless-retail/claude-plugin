@@ -9,5 +9,18 @@
   },
   "homepage": "https://www.relentlessretail.com/amazon-mcp",
   "license": "MIT",
-  "keywords": ["amazon", "seller central", "vendor central", "amazon ads", "buy box", "inventory", "e-commerce"]
+  "keywords": [
+    "amazon",
+    "seller central",
+    "vendor central",
+    "amazon ads",
+    "buy box",
+    "inventory",
+    "e-commerce"
+  ],
+  "repository": "https://github.com/relentless-retail/claude-plugin",
+  "termsOfServiceUrl": "https://www.relentlessretail.com/legal/terms",
+  "supportUrl": "https://www.relentlessretail.com/guides/ai-mcp",
+  "privacyPolicyUrl": "https://www.relentlessretail.com/legal/privacy",
+  "documentationUrl": "https://www.relentlessretail.com/amazon-mcp"
 }
