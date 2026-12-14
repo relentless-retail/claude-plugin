@@ -1,0 +1,17 @@
+{
+  "name": "relentless-retail",
+  "owner": {
+    "name": "Relentless Retail",
+    "email": "support@relentlessretail.com"
+  },
+  "metadata": {
+    "description": "Relentless Retail's Claude plugins for Amazon sellers and vendors."
+  },
+  "plugins": [
+    {
+      "name": "relentless-retail",
+      "source": "./",
+      "description": "Skills for the Relentless Retail connector: business reviews, ad spend reviews, bid advice, stock and reorder checks and Buy Box checks."
+    }
+  ]
+}

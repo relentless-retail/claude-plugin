@@ -1,0 +1,13 @@
+{
+  "name": "relentless-retail",
+  "version": "1.0.0",
+  "description": "Skills for the Relentless Retail connector: weekly Amazon business reviews, ad spend reviews, bid advice, stock and reorder checks and Buy Box checks for sellers and vendors.",
+  "author": {
+    "name": "Relentless Retail",
+    "email": "support@relentlessretail.com",
+    "url": "https://www.relentlessretail.com"
+  },
+  "homepage": "https://www.relentlessretail.com/amazon-mcp",
+  "license": "MIT",
+  "keywords": ["amazon", "seller central", "vendor central", "amazon ads", "buy box", "inventory", "e-commerce"]
+}
