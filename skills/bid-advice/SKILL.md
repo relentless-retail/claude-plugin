@@ -10,8 +10,8 @@ needs to be connected first.
 
 ## Steps
 
-1. Read the bidding guide first: call `rr_get_guide` with topic `"bidding"` and follow it. It explains how
-   Relentless Retail's bid automation works, so advice does not fight it.
+1. Read `references/bidding-guide.md` in this skill first. It explains how Amazon's placement multipliers and
+   Relentless Retail's bid automation work together, so advice does not fight the automation.
 2. Call `rr_get_context` for the account ids, ad profile ids and marketplaces.
 3. Read the evidence for the campaigns in question:
    - `rr_read_advertising` with report `keyword_performance` for keyword bids;
