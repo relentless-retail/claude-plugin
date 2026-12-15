@@ -5,8 +5,8 @@ description: Review how an Amazon business did over a period with the Relentless
 
 # Amazon business review
 
-Use the Relentless Retail connector's tools. If they are not available, say the Relentless Retail connector
-needs to be connected first.
+Use the Relentless Retail connector's tools. If they are not available, say that this skill works with the
+Relentless Retail connector.
 
 ## Steps
 

@@ -4,12 +4,8 @@ Skills that help Claude work with your Amazon business through the
 [Relentless Retail](https://www.relentlessretail.com) connector: Seller Central (3P) and Vendor Central (1P)
 accounts and their Amazon Ads profiles, in the UK, Europe and the US.
 
-The plugin holds skills only. Your data comes from the Relentless Retail connector, which you connect
-separately in Claude and sign in to with your Relentless Retail account.
-
-## Get it
-
-Find Relentless Retail in Claude's plugin directory and add it.
+The plugin holds skills only. Your data comes from the Relentless Retail connector, a separate listing in
+Claude's connector directory that uses your Relentless Retail account.
 
 ## Skills
 
@@ -24,14 +20,14 @@ Find Relentless Retail in Claude's plugin directory and add it.
 ## Requirements
 
 - A Relentless Retail account on the Growth, Pro, Custom or Pay as you go plan with at least one Amazon
-  account connected. Vendor (1P) accounts need the Pro plan.
-- The Relentless Retail connector added and connected in Claude.
+  account linked. Vendor (1P) accounts need the Pro plan.
+- The Relentless Retail connector, signed in with that account.
 
 ## Changes need your confirmation
 
 Some skills can prepare changes such as budgets, bids, negatives or repricer rules. Every change is shown to
-you first and is applied only after you confirm it. Only account admins who allowed changes when connecting
-can make them.
+you first and is applied only after you confirm it. Only account admins who allowed changes can make
+them.
 
 ## Support
 

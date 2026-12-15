@@ -5,8 +5,8 @@ description: Check where an Amazon seller is winning or losing the Buy Box, to w
 
 # Buy Box check
 
-Use the Relentless Retail connector's tools. If they are not available, say the Relentless Retail connector
-needs to be connected first.
+Use the Relentless Retail connector's tools. If they are not available, say that this skill works with the
+Relentless Retail connector.
 
 ## Steps
 

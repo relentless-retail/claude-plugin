@@ -5,8 +5,8 @@ description: Find wasted Amazon Ads spend with the Relentless Retail connector -
 
 # Amazon ad spend review
 
-Use the Relentless Retail connector's tools. If they are not available, say the Relentless Retail connector
-needs to be connected first.
+Use the Relentless Retail connector's tools. If they are not available, say that this skill works with the
+Relentless Retail connector.
 
 ## Steps
 
@@ -32,5 +32,4 @@ needs to be connected first.
   `rr_search_term_harvest_apply_decisions`).
 - The tool returns a preview. Show it, including any credit cost. The change applies only after the person
   confirms it in their AI app; never tell them it has been applied before the result says so.
-- If changes are not allowed for this person or account, explain that an account admin can allow them when
-  connecting.
+- If changes are not allowed for this person or account, explain that only an account admin can allow them.
