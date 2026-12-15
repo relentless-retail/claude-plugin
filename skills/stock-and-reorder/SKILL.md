@@ -11,10 +11,10 @@ needs to be connected first.
 ## Steps
 
 1. Call `rr_get_context` for the account ids and marketplaces.
-2. Read `rr_read_inventory_forecast_rows` for the products and marketplaces asked about. It gives each
+2. Read `rr_read_inventory` with report `forecast_rows` for the products and marketplaces asked about. It gives each
    product's urgency, reorder-by date, days overdue and suggested reorder quantity.
-3. For stock already on its way, read `rr_read_inventory_inbound_shipments`.
-4. For a per-country view, read `rr_read_inventory_country_summary`.
+3. For stock already on its way, read `rr_read_inventory` with report `inbound_shipments`.
+4. For a per-country view, read `rr_read_inventory` with report `country_summary`.
 5. If a read answers with `status: "running"` and a `job_id`, fetch it with `rr_get_job`.
 
 ## How to answer

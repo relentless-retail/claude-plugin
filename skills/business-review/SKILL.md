@@ -12,11 +12,11 @@ needs to be connected first.
 
 1. Call `rr_get_context`. Use only the account ids and marketplace codes it returns. Note any reads listed
    in `reads_not_on_plan`, and say so if the person asks for one of them rather than guessing the figures.
-2. Read the headline with `rr_read_sales_summary` for the period asked. When no period is given, use the last
+2. Read the headline with `rr_read_sales` with report `summary` for the period asked. When no period is given, use the last
    complete week compared with the week before.
-3. Read what moved with `rr_read_sales_product_movers` for the same windows.
-4. Read advertising with `rr_read_advertising_account_summary` for the same windows.
-5. Only if the person asks about profit or margin, read `rr_read_finance_pnl_summary`.
+3. Read what moved with `rr_read_sales` with report `product_movers` for the same windows.
+4. Read advertising with `rr_read_advertising` with report `account_summary` for the same windows.
+5. Only if the person asks about profit or margin, read `rr_read_finance` with report `pnl_summary`.
 6. If a read answers with `status: "running"` and a `job_id`, fetch it with `rr_get_job`.
 
 ## How to answer

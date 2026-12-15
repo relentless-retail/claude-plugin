@@ -12,10 +12,10 @@ needs to be connected first.
 
 1. Call `rr_get_context`. Use only its account ids, ad profile ids and marketplace codes. Check whether this
    person may make changes before offering any.
-2. Rank campaigns with `rr_read_advertising_campaign_efficiency` for the period asked (default: month to date).
-3. For the campaigns that stand out, read `rr_read_advertising_keyword_performance` and
-   `rr_read_advertising_search_term_opportunities`.
-4. For negatives and harvesting, read `rr_search_term_harvest_read_recommendations`.
+2. Rank campaigns with `rr_read_advertising` with report `campaign_efficiency` for the period asked (default: month to date).
+3. For the campaigns that stand out, read `rr_read_advertising` with report `keyword_performance` and
+   `rr_read_advertising` with report `search_term_opportunities`.
+4. For negatives and harvesting, read `rr_read_search_term_harvest` with report `read_recommendations`.
 5. Before suggesting any bid, bid limit, bid automation or placement change, follow the `bid-advice` skill.
 6. If a read answers with `status: "running"` and a `job_id`, fetch it with `rr_get_job`.
 
