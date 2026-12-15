@@ -7,13 +7,9 @@ accounts and their Amazon Ads profiles, in the UK, Europe and the US.
 The plugin holds skills only. Your data comes from the Relentless Retail connector, which you connect
 separately in Claude and sign in to with your Relentless Retail account.
 
-## Install
+## Get it
 
-In Claude Code:
-
-```
-/plugin install relentless-retail --marketplace relentless-retail/claude-plugin
-```
+Find Relentless Retail in Claude's plugin directory and add it.
 
 ## Skills
 
