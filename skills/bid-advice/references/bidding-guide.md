@@ -3,7 +3,7 @@ Bidding guide: placement multipliers and bid automation
 Placement multipliers (Amazon)
 - A keyword or target has a base bid. A campaign can add a percentage on top of it for where the ad shows. Sponsored Products: top of search (the first row of the first results page), rest of search, product pages and Amazon Business, each 0% to +900%, so +900% means ten times the base bid in that placement. Sponsored Brands has its own placement list and an option that lets Amazon set the adjustments itself.
 - The adjustment only applies in its own placement: with +900% on top of search and 0% elsewhere, the same keyword bids ten times as much at the top of search as it does in rest of search and on product pages.
-- Adjustments multiply, they never add: a placement adjustment and an audience adjustment on the same campaign stack on top of each other. Amazon's dynamic bidding setting (down only, or up and down) can move the bid further in real time.
+- Adjustments multiply, they never add: a placement adjustment and an audience adjustment on the same campaign stack on top of each other. Amazon's dynamic bidding (down only, or up and down) can move the bid further in real time.
 - Sponsored Display works differently: bids are set per target, and these placement and audience adjustments do not apply to it here.
 
 How the bid automation works with them
